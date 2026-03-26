@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Naman Mahajan — Architect of Digital Narratives</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body data-page="home">
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-inner">
+            <div class="loader-bar"></div>
+            <span class="loader-text">NAMAN MAHAJAN</span>
+            <span class="loader-sub">Loading Experience...</span>
+        </div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- PAGE TRANSITION OVERLAY -->
+    <div class="page-transition" id="pageTransition">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path id="transPath" d="M0,100 C50,100 50,100 100,100 L100,100 L0,100 Z" fill="#0a0a0a" />
+        </svg>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo magnetic-btn">NM<span class="dot">.</span></a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active magnetic-btn">Home</a>
+            <a href="workspace.html" class="nav-link magnetic-btn">Workspace</a>
+            <a href="workspace.html#contact" class="nav-link magnetic-btn">Contact</a>
+        </div>
+        <button class="hamburger magnetic-btn" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-link active">Home</a>
+        <a href="workspace.html" class="mobile-link">Workspace</a>
+        <a href="workspace.html#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="hero">
+        <div class="parallax-bg">
+            <img src="images/ezgif-frame-001.jpg" alt="" class="parallax-img" data-speed="0.15" />
+            <img src="images/ezgif-frame-002.jpg" alt="" class="parallax-img img-float-right" data-speed="0.25" />
+            <img src="images/ezgif-frame-003.jpg" alt="" class="parallax-img img-float-left" data-speed="0.1" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-tag reveal-up">— Digital Artisan</div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" data-delay="0.1">Architect of</span>
+                <span class="title-line gradient-text reveal-up" data-delay="0.2">Digital Narratives</span>
+            </h1>
+            <div class="hero-exceptional-text" style="text-align:center;margin:32px 0 0 0;">
+                <span style="font-family: 'Syne', 'Space Grotesk', 'Inter', sans-serif; font-size:2.2rem; font-weight:800; letter-spacing:1px; background: linear-gradient(135deg, #ff4a5a 0%, #ff8a5c 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display:inline-block;">About to do something exceptional</span>
+            </div>
+            <div class="hero-desc reveal-up" data-delay="0.35">
+                <p>You don't need another "content writer."</p>
+                <p>You don't need someone who just throws words on a page and hopes Google notices.</p>
+                <p>You need an <strong>asset</strong> — something that works for you 24/7, brings traffic while you
+                    sleep, and quietly turns visitors into paying customers.</p>
+                <p class="highlight">That's where I come in.</p>
+                <p>I don't just write blogs; I build <em>conversion machines</em>.</p>
+                <p>High-end cinematic editing meets data-driven SEO strategy.</p>
+            </div>
+            <div class="scroll-indicator reveal-up" data-delay="0.5">
+                <div class="scroll-line"></div>
+                <span>Scroll to explore</span>
+            </div>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+    </section>
+
+    <!-- ============ PHILOSOPHY SECTION ============ -->
+    <section class="section philosophy" id="philosophy">
+        <div class="parallax-bg">
+            <img src="images/ezgif-frame-004.jpg" alt="" class="parallax-img" data-speed="0.12" />
+            <img src="images/ezgif-frame-005.jpg" alt="" class="parallax-img img-float-right" data-speed="0.2" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">— 01</span>
+                <h2 class="section-title">The Philosophy</h2>
+                <h3 class="section-subtitle gradient-text">Why Naman Mahajan?</h3>
+            </div>
+            <div class="philosophy-content reveal-up" data-delay="0.15">
+                <p>In a world flooded with AI-generated noise, I provide the <strong>human edge</strong>. Every word is
+                    calculated using psychological triggers and technical SEO parameters. My mission is to elevate
+                    brands from "just another link" to <em>"the only authority"</em> in their niche.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS GRID ============ -->
+    <section class="section skills" id="skills">
+        <div class="parallax-bg">
+            <img src="images/ezgif-frame-006.jpg" alt="" class="parallax-img img-center" data-speed="0.18" />
+            <img src="images/ezgif-frame-007.jpg" alt="" class="parallax-img img-float-left" data-speed="0.08" />
+            <img src="images/ezgif-frame-008.jpg" alt="" class="parallax-img img-float-right" data-speed="0.22" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="skills-grid">
+                <div class="skill-card glass-card reveal-up" data-delay="0">
+                    <div class="skill-icon">⚡</div>
+                    <h3>Technical SEO</h3>
+                    <p>Keywords aren't just words; they are search intent blueprints. I map out the journey of your user
+                        from the first click to the final purchase.</p>
+                </div>
+                <div class="skill-card glass-card reveal-up" data-delay="0.15">
+                    <div class="skill-icon">🎬</div>
+                    <h3>Cinematic Art</h3>
+                    <p>Visual storytelling that captures attention in the first 2 seconds. From color grading to sound
+                        design, every frame matters.</p>
+                </div>
+                <div class="skill-card glass-card reveal-up" data-delay="0.3">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Web Architecture</h3>
+                    <p>Pixel-perfect, performance-optimized websites that load in under 2 seconds and convert visitors
+                        into loyal customers with immersive UI/UX.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ THE 1% RULE ============ -->
+    <section class="section rule" id="rule">
+        <div class="parallax-bg">
+            <img src="images/9.jpg" alt="" class="parallax-img" data-speed="0.14" />
+            <img src="images/10.jpg" alt="" class="parallax-img img-float-left" data-speed="0.25" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">— 02</span>
+                <h2 class="section-title">The 1% Rule</h2>
+            </div>
+            <div class="rule-content reveal-up" data-delay="0.15">
+                <blockquote class="rule-quote">
+                    I collaborate selectively with brands that are committed to operating at the top tier of their
+                    industry, with a strong focus on quality, exclusivity, and long-term impact.
+                </blockquote>
+                <p>My approach is strategy-led and intentionally limited — ensuring every project receives the highest
+                    level of attention and precision. Beginning with in-depth market research, comprehensive competitor
+                    analysis, clear brand positioning, and results-driven execution.</p>
+                <p>Every asset created is not only visually refined but <strong>purposeful, data-informed, and
+                        designed</strong> to elevate perception, strengthen authority, and deliver measurable growth.
+                </p>
+            </div>
+            <div class="rule-stats reveal-up" data-delay="0.3">
+                <div class="stat glass-card">
+                    <span class="stat-num" data-count="50">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+                <div class="stat glass-card">
+                    <span class="stat-num" data-count="98">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Client Retention</span>
+                </div>
+                <div class="stat glass-card">
+                    <span class="stat-num" data-count="30">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Global Brands</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA SECTION ============ -->
+    <section class="section cta-section" id="cta">
+        <div class="parallax-bg">
+            <img src="images/11.jpg" alt="" class="parallax-img" data-speed="0.1" />
+            <img src="images/12.jpg" alt="" class="parallax-img img-float-right" data-speed="0.2" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container cta-container">
+            <h2 class="cta-title reveal-up">Ready to Build Something <span class="gradient-text">Legendary</span>?</h2>
+            <p class="cta-desc reveal-up" data-delay="0.1">Step inside my workspace. Explore the services, pick your
+                weapon, and let's dominate your niche.</p>
+            <a href="workspace.html" class="cta-btn magnetic-btn reveal-up" data-delay="0.2" id="exploreBtn">
+                <span>Explore My Workspace</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-logo">NM<span class="dot">.</span></span>
+            <p>© 2026 Naman Mahajan. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/YOUR_HANDLE" target="_blank" class="magnetic-btn">Instagram</a>
+                <a href="https://www.fiverr.com/YOUR_PROFILE" target="_blank" class="magnetic-btn">Fiverr</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Workspace — Naman Mahajan</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body data-page="workspace">
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-inner">
+            <div class="loader-bar"></div>
+            <span class="loader-text">WORKSPACE</span>
+            <span class="loader-sub">Preparing Arsenal...</span>
+        </div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- PAGE TRANSITION OVERLAY -->
+    <div class="page-transition" id="pageTransition">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path id="transPath" d="M0,100 C50,100 50,100 100,100 L100,100 L0,100 Z" fill="#0a0a0a" />
+        </svg>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo magnetic-btn">NM<span class="dot">.</span></a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link magnetic-btn">Home</a>
+            <a href="workspace.html" class="nav-link active magnetic-btn">Workspace</a>
+            <a href="#contact" class="nav-link magnetic-btn">Contact</a>
+        </div>
+        <button class="hamburger magnetic-btn" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="workspace.html" class="mobile-link active">Workspace</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- ============ WORKSPACE HERO ============ -->
+    <section class="workspace-hero">
+        <div class="parallax-bg">
+            <img src="images/ezgif-frame-013.jpg" alt="" class="parallax-img" data-speed="0.15" />
+            <img src="images/ezgif-frame-014.jpg" alt="" class="parallax-img img-float-right" data-speed="0.22" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-tag reveal-up">— Select Your Weapon</div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" data-delay="0.1">My</span>
+                <span class="title-line gradient-text reveal-up" data-delay="0.2">Workspace</span>
+            </h1>
+            <div class="hero-exceptional-text" style="text-align:center;margin:32px 0 0 0;">
+                <span style="font-family: 'Syne', 'Space Grotesk', 'Inter', sans-serif; font-size:2.2rem; font-weight:800; letter-spacing:1px; background: linear-gradient(135deg, #ff4a5a 0%, #ff8a5c 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display:inline-block;">Unleash your next big idea here</span>
+            </div>
+            <p class="hero-desc reveal-up" data-delay="0.3">Premium services engineered for domination. Every package is
+                a precision tool built to position your brand at the absolute top.</p>
+        </div>
+    </section>
+
+    <!-- ============ COPYWRITING SECTION ============ -->
+    <section class="section pricing-section" id="copywriting">
+        <div class="parallax-bg">
+            <img src="images/ezgif-frame-015.jpg" alt="" class="parallax-img" data-speed="0.1" />
+            <img src="images/ezgif-frame-016.jpg" alt="" class="parallax-img img-float-left" data-speed="0.2" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">— 01</span>
+                <h2 class="section-title">Copywriting</h2>
+                <p class="section-desc">Words that sell. Copy that converts. Content that ranks.</p>
+            </div>
+            <div class="pricing-grid">
+
+                <div class="pricing-card glass-card reveal-up" data-delay="0" data-plan="Basic Copywriting"
+                    data-price="$10"
+                    data-details="300 Words • 2 Days Delivery|Perfect for quick announcements or product descriptions.|Clean, SEO-friendly copy that gets straight to the point.|Ideal for landing page sections, email snippets, or short ad copy.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Starter</span>
+                    <h3 class="card-title">Basic</h3>
+                    <div class="card-price">$10</div>
+                    <p class="card-meta">300 Words • 2 Days Delivery</p>
+                    <ul class="card-features">
+                        <li>Quick Announcements</li>
+                        <li>Product Descriptions</li>
+                        <li>SEO-Friendly Copy</li>
+                        <li>1 Revision Round</li>
+                    </ul>
+                    <p class="card-quote">"Great brands start with a single powerful sentence."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+                <div class="pricing-card glass-card featured reveal-up" data-delay="0.15" data-plan="Growth Copywriting"
+                    data-price="$20"
+                    data-details="700 Words • 3 Days Delivery|Ideal for weekly blog updates to keep your site fresh.|Strategic keyword placement for organic ranking.|Engaging hooks that keep readers scrolling.|Internal linking suggestions included.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Popular</span>
+                    <h3 class="card-title">Growth</h3>
+                    <div class="card-price">$20</div>
+                    <p class="card-meta">700 Words • 3 Days Delivery</p>
+                    <ul class="card-features">
+                        <li>Weekly Blog Updates</li>
+                        <li>Keyword Strategy</li>
+                        <li>Engagement Hooks</li>
+                        <li>Internal Linking</li>
+                        <li>2 Revision Rounds</li>
+                    </ul>
+                    <p class="card-quote">"Consistency builds empires. One blog at a time."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+                <div class="pricing-card glass-card reveal-up" data-delay="0.3" data-plan="Authority Copywriting"
+                    data-price="$25"
+                    data-details="1220+ Words • 4 Days Delivery|Deep Topic Research|Competitor Keyword Mapping|Internal Linking Strategy|High Conversion Hooks|Fully optimized for E-E-A-T signals & topical authority.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Premium</span>
+                    <h3 class="card-title">Authority</h3>
+                    <div class="card-price">$25</div>
+                    <p class="card-meta">1220+ Words • 4 Days Delivery</p>
+                    <ul class="card-features">
+                        <li>✓ Deep Topic Research</li>
+                        <li>✓ Competitor Keyword Mapping</li>
+                        <li>✓ Internal Linking Strategy</li>
+                        <li>✓ High Conversion Hooks</li>
+                        <li>✓ Unlimited Revisions</li>
+                    </ul>
+                    <p class="card-quote">"Authority isn't given. It's engineered."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ VIDEO EDITING SECTION ============ -->
+    <section class="section pricing-section" id="video">
+        <div class="parallax-bg">
+            <img src="images/ezgif-frame-017.jpg" alt="" class="parallax-img" data-speed="0.12" />
+            <img src="images/ezgif-frame-018.jpg" alt="" class="parallax-img img-float-right" data-speed="0.18" />
+            <img src="images/ezgif-frame-019.jpg" alt="" class="parallax-img img-float-left" data-speed="0.08" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">— 02</span>
+                <h2 class="section-title">Video Editing</h2>
+                <p class="section-desc">Cinematic precision. Every frame engineered for impact.</p>
+            </div>
+            <div class="pricing-grid">
+
+                <div class="pricing-card glass-card reveal-up" data-delay="0" data-plan="Short Form Edit"
+                    data-price="$3"
+                    data-details="60 Sec • Reels/TikTok/Shorts|Viral-ready edits with dynamic subtitles and sound FX.|Trending transitions & effects.|Hook-optimized first 3 seconds.|Platform-specific aspect ratios.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Quick</span>
+                    <h3 class="card-title">Short Form</h3>
+                    <div class="card-price">$3</div>
+                    <p class="card-meta">60 Sec • Reels / TikTok / Shorts</p>
+                    <ul class="card-features">
+                        <li>Dynamic Subtitles</li>
+                        <li>Sound FX & Music</li>
+                        <li>Trending Transitions</li>
+                        <li>Hook-Optimized Intro</li>
+                    </ul>
+                    <p class="card-quote">"60 seconds to stop the scroll. Make it count."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+                <div class="pricing-card glass-card featured reveal-up" data-delay="0.15" data-plan="Standard Edit"
+                    data-price="$5"
+                    data-details="5 Mins • YouTube/Ads|Clean professional cuts for brand storytelling.|Color correction & audio leveling.|Smooth transitions & pacing.|Lower thirds & text overlays.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Popular</span>
+                    <h3 class="card-title">Standard Edit</h3>
+                    <div class="card-price">$5</div>
+                    <p class="card-meta">5 Mins • YouTube / Ads</p>
+                    <ul class="card-features">
+                        <li>Professional Cuts</li>
+                        <li>Color Correction</li>
+                        <li>Audio Leveling</li>
+                        <li>Text Overlays</li>
+                        <li>1 Revision Round</li>
+                    </ul>
+                    <p class="card-quote">"Clean cuts. Clear message. Maximum impact."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+                <div class="pricing-card glass-card reveal-up" data-delay="0.3" data-plan="Cinematic Story"
+                    data-price="$8"
+                    data-details="Up to 10 Mins • Full Narrative|✓ Advanced Color Grading|✓ Professional Sound Design|✓ Seamless Transitions|✓ Multi-cam Syncing|Full cinematic experience — every frame crafted like a movie.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Pro</span>
+                    <h3 class="card-title">Cinematic Story</h3>
+                    <div class="card-price">$8</div>
+                    <p class="card-meta">Up to 10 Mins • Full Narrative</p>
+                    <ul class="card-features">
+                        <li>✓ Advanced Color Grading</li>
+                        <li>✓ Professional Sound Design</li>
+                        <li>✓ Seamless Transitions</li>
+                        <li>✓ Multi-cam Syncing</li>
+                        <li>✓ 2 Revision Rounds</li>
+                    </ul>
+                    <p class="card-quote">"Cinema isn't just watched — it's felt."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WEB DEVELOPMENT SECTION ============ -->
+    <section class="section pricing-section" id="webdev">
+        <div class="parallax-bg">
+            <img src="images/ezgif-frame-020.jpg" alt="" class="parallax-img" data-speed="0.14" />
+            <img src="images/ezgif-frame-021.jpg" alt="" class="parallax-img img-float-right" data-speed="0.2" />
+            <img src="images/ezgif-frame-022.jpg" alt="" class="parallax-img img-float-left" data-speed="0.1" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">— 03</span>
+                <h2 class="section-title">Web Development</h2>
+                <p class="section-desc">Pixel-perfect digital experiences that convert and dominate.</p>
+            </div>
+            <div class="pricing-grid">
+
+                <div class="pricing-card glass-card reveal-up" data-delay="0" data-plan="Landing Page" data-price="$80"
+                    data-details="Single Page • 5 Days Delivery|Responsive one-page design.|Basic SEO setup & meta tags.|Contact form integration.|Mobile-first approach.|Fast loading — optimized assets.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Starter</span>
+                    <h3 class="card-title">Landing Page</h3>
+                    <div class="card-price">$80</div>
+                    <p class="card-meta">Single Page • 5 Days Delivery</p>
+                    <ul class="card-features">
+                        <li>Responsive Design</li>
+                        <li>Basic SEO Setup</li>
+                        <li>Contact Form</li>
+                        <li>Mobile-First</li>
+                        <li>Performance Optimized</li>
+                    </ul>
+                    <p class="card-quote">"One page. One goal. Total conversion."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+                <div class="pricing-card glass-card featured reveal-up" data-delay="0.15" data-plan="Business Website"
+                    data-price="$200"
+                    data-details="Multi-page • 10 Days Delivery|Up to 5 pages with modern UI/UX.|CMS integration (WordPress/custom).|Advanced SEO & schema markup.|Animations & micro-interactions.|Contact forms & analytics setup.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Popular</span>
+                    <h3 class="card-title">Business Site</h3>
+                    <div class="card-price">$200</div>
+                    <p class="card-meta">Multi-page • 10 Days Delivery</p>
+                    <ul class="card-features">
+                        <li>Up to 5 Pages</li>
+                        <li>CMS Integration</li>
+                        <li>Advanced SEO & Schema</li>
+                        <li>Custom Animations</li>
+                        <li>Analytics Setup</li>
+                    </ul>
+                    <p class="card-quote">"Your digital HQ. Built to scale."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+                <div class="pricing-card glass-card reveal-up" data-delay="0.3" data-plan="Premium Full-Stack"
+                    data-price="$450"
+                    data-details="Custom Web App • 20 Days Delivery|✓ Full-stack development (React/Next.js)|✓ Database & API integration|✓ Admin dashboard panel|✓ Authentication & security|✓ Deployment & 30 days support|Enterprise-grade code for serious brands.">
+                    <div class="card-glow"></div>
+                    <span class="card-tag">Elite</span>
+                    <h3 class="card-title">Premium Full-Stack</h3>
+                    <div class="card-price">$450</div>
+                    <p class="card-meta">Custom App • 20 Days Delivery</p>
+                    <ul class="card-features">
+                        <li>✓ React / Next.js</li>
+                        <li>✓ Database & API</li>
+                        <li>✓ Admin Dashboard</li>
+                        <li>✓ Auth & Security</li>
+                        <li>✓ 30 Days Support</li>
+                    </ul>
+                    <p class="card-quote">"Code that scales. Systems that dominate."</p>
+                    <button class="card-btn magnetic-btn">Select Plan</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="section contact-section" id="contact">
+        <div class="parallax-bg">
+            <img src="images/23.jpg" alt="" class="parallax-img" data-speed="0.1" />
+        </div>
+        <div class="section-overlay"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">— Let's Talk</span>
+                <h2 class="section-title">Start a Project</h2>
+                <p class="section-desc">Fill the form or reach me directly.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form glass-card reveal-up" action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+                    method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required />
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required />
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <select name="service" required>
+                            <option value="" disabled selected>Select Service</option>
+                            <option>Copywriting</option>
+                            <option>Video Editing</option>
+                            <option>Web Development</option>
+                        </select>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="4" placeholder="Tell me about your project..."
+                            required></textarea>
+                        <div class="input-line"></div>
+                    </div>
+                    <button type="submit" class="cta-btn magnetic-btn">
+                        <span>Send Message</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </form>
+                <div class="contact-info reveal-up" data-delay="0.15">
+                    <div class="info-card glass-card">
+                        <h4>Direct Links</h4>
+                        <a href="https://www.instagram.com/YOUR_HANDLE" target="_blank" class="info-link magnetic-btn">
+                            <span class="link-icon">📸</span> Instagram DM
+                        </a>
+                        <a href="https://www.fiverr.com/YOUR_PROFILE" target="_blank" class="info-link magnetic-btn">
+                            <span class="link-icon">🟢</span> Fiverr Profile
+                        </a>
+                    </div>
+                    <div class="info-card glass-card">
+                        <h4>Response Time</h4>
+                        <p>Usually within 2-4 hours. For urgent projects, DM me on Instagram.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ MODAL ============ -->
+    <div class="modal-overlay" id="modal">
+        <canvas id="waveCanvas"></canvas>
+        <div class="modal-content glass-card">
+            <button class="modal-close magnetic-btn" id="modalClose">✕</button>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <div class="modal-price" id="modalPrice"></div>
+            <div class="modal-details" id="modalDetails"></div>
+            <div class="modal-actions">
+                <a href="https://www.instagram.com/YOUR_HANDLE" target="_blank" class="modal-btn insta magnetic-btn">
+                    <span>📸</span> Order via Instagram
+                </a>
+                <a href="https://www.fiverr.com/YOUR_PROFILE" target="_blank" class="modal-btn fiverr magnetic-btn">
+                    <span>🟢</span> Order on Fiverr
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-logo">NM<span class="dot">.</span></span>
+            <p>© 2026 Naman Mahajan. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/YOUR_HANDLE" target="_blank" class="magnetic-btn">Instagram</a>
+                <a href="https://www.fiverr.com/YOUR_PROFILE" target="_blank" class="magnetic-btn">Fiverr</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
